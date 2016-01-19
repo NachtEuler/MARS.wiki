@@ -2,6 +2,10 @@ This is an ongoing description and partial-blog about the progress of MARS.
 
 ***
 
+**Jan 19th, 2016**
+
+Serious issues with the way my router ignores NTFS attributes and permission have caused me to waste a lot of time looking for some means of write-protection to secure personal backups. It is very tempting to add an old computer running a server, but this is rather contrary to my initial aim. In the meantime I'm working on code to find duplicate files, some of the checksum stuff may end up on MARS.
+
 **Jan 11th, 2016**
 
 Start of MARS development. I have already copied loads of music from CDs (as part of a Christmas present) and handfuls of recordings from records and cassettes which still need to be broken into usable tracks and put somewhere, years worth of photos that generally don't need to be on a computer, etc. etc. As such, I've spent the past week playing with my router (which does have a simple embedded media-server, though not to my liking) and windows network discovery options (which while viable would mean manual accessing everything, though of course I'm not sure if Sync options would be sufficient). This option, automating things myself, seems to like the best solution as well as the most educational.
