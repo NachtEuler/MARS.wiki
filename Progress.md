@@ -2,6 +2,23 @@ This is an ongoing description and partial-blog about the progress of MARS.
 
 ***
 
+**Jan 20th, 2016**
+Tentative answer to earlier design questions:
+ 2. Yes. It's a little bit more fun to tackle these abstractions; and while presently needless in my network may prove useful in the future, e.g. I may want a smaller device like a phone to get data from computer as well as an external hard-drive.
+ 3. No. This is should be easier to add latter, but MARS should operate by handing down files only.
+ 4. MARS should not modify archives when comping from them (as it require download and upload and creates synchronization issues). As such it should be read-only in some way, but controlling user actions on the files directly seems out of the question for now.
+ 5. Nothing for now.
+ 6. Not unless the destinations of copies are specified in some further detail.
+ 7. Either or.
+ 9. I am leaning to three levels of control, never overwrite files, overwrite files only when the size changes, overwrite files when the hash changes. The main though behind using size is that I don't care about things like star-ratings in mp3.
+
+ New questions:
+ 10. Should master indices be integrated with catalogues?
+ 11. How important is having unique names for files and how do I get around it, what happens for instance if two archives give different files the same name, what does a user archive do with the second file?
+ 12. Explicit list for things like location will obviously be included many redundancies; if an Artist/Album folder has 10 tracks and an Artist has 10 Album folders in our archive, then the Artist folder appears 100 times. How should these redundancies be reduced?
+
+
+
 **Jan 19th, 2016**
 
 Serious issues with the way my router ignores NTFS attributes and permission have caused me to waste a lot of time looking for some means of write-protection to secure personal backups. It is very tempting to add an old computer running a server, but this is rather contrary to my initial aim. In the meantime I'm working on code to find duplicate files, some of the checksum stuff may end up on MARS.
