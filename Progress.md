@@ -3,6 +3,7 @@ This is an ongoing description and partial-blog about the progress of MARS.
 ***
 
 **Jan 20th, 2016**
+
 Tentative answer to earlier design questions:
  2. Yes. It's a little bit more fun to tackle these abstractions; and while presently needless in my network may prove useful in the future, e.g. I may want a smaller device like a phone to get data from computer as well as an external hard-drive.
  3. No. This is should be easier to add latter, but MARS should operate by handing down files only.
