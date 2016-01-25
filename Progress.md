@@ -2,6 +2,15 @@ This is an ongoing description and partial-blog about the progress of MARS.
 
 ***
 
+**Jan 25th, 2016**
+
+Conceived and coded Glossary to answer question 12. Another option would be to out records in a tree-structure themselves mirroring the file system and build paths when reading, which may save more space but may be difficult to deal with in the long run. Currently I plan to keep paths in glossary while the program is used.
+
+To avoid issues in 11 I've swapped to using unique id's rather than names. Also, I really wanted to say an index was just another catalogue and have only one class, but at present the answer to 10 is no. Unique ids make index's having special fields even more valuable, and incidences once put in use cannot be seriously modified (mostly because other archives depend on the unique id being the same and I don't presently wish to devise a system to show when an id has been deleted, also the spirit of an archive to store indefinitely anyway so it should not be an issue).
+
+Hopefully I am close enough to a final design to really start coding. My current ambition is to get a working catalogue this week.
+
+
 **Jan 20th, 2016**
 
 Tentative answer to earlier design questions:
