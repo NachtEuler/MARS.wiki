@@ -2,6 +2,10 @@ This is an ongoing description and partial-blog about the progress of MARS.
 
 ***
 
+**Jan 27th, 2016**
+
+Wrote generic methods to read and write lots of data from buffer and channel based on draft from Catalogue. Need to make Glossary a collection or drop use of Collection.
+
 **Jan 26th, 2016**
 
 Working NIO. Wrote most of the code this morning and the test this evening. Reading buffers is bit more difficult than expected, since part of record may be left in them. Surely there is an elegant solution. Parameters for the test are file-name and seed for random data. Random data is written to and read from the file, then printed output and input together for comparison. The file can also be checked with a hex editor to read one part at a time. Clean it all up tomorrow.
