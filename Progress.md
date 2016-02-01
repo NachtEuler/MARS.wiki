@@ -2,7 +2,7 @@ This is an ongoing description and partial-blog about the progress of MARS.
 
 ***
 
-** Feb 1st, 2016**
+**Feb 1st, 2016**
 
 Minor test of Catalogue to make sure all data is written to the file where we think it is. Manually checked individual bytes of a one record catalogue containing a hypothetical "Some\Path\Some.File" file. Glossary working as Collection of it's meanings. 
 
