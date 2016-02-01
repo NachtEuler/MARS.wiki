@@ -2,6 +2,11 @@ This is an ongoing description and partial-blog about the progress of MARS.
 
 ***
 
+** Feb 1st, 2016**
+
+Minor test of Catalogue to make sure all data is written to the file where we think it is. Manually checked individual bytes of a one record catalogue containing a hypothetical "Some\Path\Some.File" file. Glossary working as Collection of it's meanings. 
+
+
 **Jan 27th, 2016**
 
 Wrote generic methods to read and write lots of data from buffer and channel based on draft from Catalogue. Need to make Glossary a collection or drop use of Collection.
