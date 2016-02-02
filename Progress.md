@@ -2,6 +2,11 @@ This is an ongoing description and partial-blog about the progress of MARS.
 
 ***
 
+**Feb 2nd, 2016**
+
+Tested Catalogue with real data. The current test loads data files a directory into a catalogue (with real paths & hashes, but fake extra data and ids). The first catalogue is written to and read from a file to produce a second catalogue. Both catalogues are printed via PrintStreams for a readable version. The second catalogue is written to a second catalogue file. Both catalogue files and print files are compared in the console to ensure data is identical. The whole process took nearly 7 mins to complete on music library, almost all of which is spent loading files from the directory and computing hashes.
+
+
 **Feb 1st, 2016**
 
 Minor test of Catalogue to make sure all data is written to the file where we think it is. Manually checked individual bytes of a one record catalogue containing a hypothetical "Some\Path\Some.File" file. Glossary working as Collection of it's meanings. 
